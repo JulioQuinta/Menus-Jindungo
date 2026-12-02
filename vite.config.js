@@ -38,7 +38,7 @@ export default defineConfig({
         clientsClaim: true,
         skipWaiting: true,
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/api\//, /\/[^/?]+\.[^/]+$/],
+        navigateFallbackDenylist: [/^\/api\//, /^\/sitemap\.xml$/, /^\/robots\.txt$/, /\/[^/?]+\.[^/]+$/],
         maximumFileSizeToCacheInBytes: 5000000, // [NEW] Allow files up to 5MB to be cached (important for large bundles)
         runtimeCaching: [
           {

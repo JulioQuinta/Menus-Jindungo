@@ -1668,10 +1668,10 @@ const LandingPage = () => {
                     <div className="md:col-span-3 space-y-3 text-xs text-gray-400">
                         <span className="font-display font-bold text-white uppercase tracking-wider block">Planos Mensais</span>
                         <div className="space-y-1.5 bg-white/[0.03] border border-white/10 p-4 rounded-2xl">
-                            <div className="flex justify-between"><span>Plano Start:</span><strong className="text-white">15.000 Kz</strong></div>
-                            <div className="flex justify-between"><span>Plano Business:</span><strong className="text-[#D4AF37]">25.000 Kz</strong></div>
-                            <div className="flex justify-between"><span>Plano Corporate:</span><strong className="text-white">40.000 Kz</strong></div>
-                            <div className="flex justify-between"><span>Facturação AGT:</span><strong className="text-emerald-400">25.000 Kz</strong></div>
+                            <div className="flex justify-between"><span>Plano Start:</span><strong className="text-white">20.000 Kz</strong></div>
+                            <div className="flex justify-between"><span>Plano Business:</span><strong className="text-[#D4AF37]">30.000 Kz</strong></div>
+                            <div className="flex justify-between"><span>Plano Corporate:</span><strong className="text-white">45.000 Kz</strong></div>
+                            <div className="flex justify-between"><span>Facturação AGT:</span><strong className="text-emerald-400">30.000 Kz</strong></div>
                         </div>
                     </div>
                 </div>

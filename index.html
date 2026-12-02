@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Menús Jindungo | Menu Digital QR, KDS Cozinha e Facturação AGT em Angola</title>
   <meta name="description" content="Menús Jindungo é a plataforma angolana inteligente para restaurantes, cafés, esplanadas e pastelarias: Menu Digital QR Code na mesa, Ecrã KDS na cozinha, Terminal do Garçom por PIN, Rastreio Take-Away/Delivery GPS e Facturação Electrónica Certificada AGT (FE/305/AGT/2026)." />
-  <meta name="keywords" content="menu digital Angola, menu QR code restaurante Luanda, software facturação AGT restaurantes, KDS cozinha Angola, sistema POS restauração Angola, cardápio digital Luanda, Menús Jindungo" />
+  <meta name="keywords" content="Menús Jindungo, Menus Jindungo, menu digital Angola, menu QR code restaurante Luanda, software facturação AGT restaurantes, KDS cozinha Angola, sistema POS restauração Angola, cardápio digital Luanda" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://menusjindungo.ao/" />
 
@@ -26,27 +26,120 @@
   <meta name="twitter:description" content="Plataforma inteligente para restauração em Angola: Menu QR na mesa, KDS, Terminal do Garçom e Facturação Certificada AGT." />
   <meta name="twitter:image" content="https://menusjindungo.ao/qr_table_menu.png" />
 
-  <!-- Structured Data (JSON-LD) for Google Search -->
+  <!-- Structured Data (JSON-LD @graph: Organization, WebSite, SoftwareApplication & FAQPage) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Menús Jindungo",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web, Windows, Android, iOS",
-      "url": "https://menusjindungo.ao/",
-      "image": "https://menusjindungo.ao/jindungo_logo_v3.png",
-      "description": "Plataforma inteligente para restaurantes em Angola com Menu Digital QR Code, Ecrã KDS na cozinha, Terminal do Garçom por PIN, Rastreio de Encomendas e Facturação Electrónica Certificada AGT.",
-      "areaServed": {
-        "@type": "Country",
-        "name": "Angola"
-      },
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "AOA",
-        "lowPrice": "20000",
-        "highPrice": "45000"
-      }
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://menusjindungo.ao/#organization",
+          "name": "Menús Jindungo",
+          "alternateName": ["Menus Jindungo", "Menús Jindungo Angola", "Menu Digital Smart Jindungo"],
+          "url": "https://menusjindungo.ao/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://menusjindungo.ao/jindungo_logo_v3.png"
+          },
+          "description": "Empresa tecnológica angolana criadora da plataforma Menús Jindungo: sistema completo de Menu Digital QR Code, Ecrã KDS da Cozinha, Terminal do Garçom por PIN, Rastreio de Encomendas e Facturação Electrónica Certificada pela AGT (N.º FE/305/AGT/2026) para restaurantes, cafés, esplanadas e pastelarias em Angola.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Luanda",
+            "addressCountry": "AO"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Angola"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://menusjindungo.ao/#website",
+          "url": "https://menusjindungo.ao/",
+          "name": "Menús Jindungo",
+          "alternateName": "Menus Jindungo",
+          "inLanguage": "pt-AO",
+          "publisher": {
+            "@id": "https://menusjindungo.ao/#organization"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://menusjindungo.ao/#software",
+          "name": "Menús Jindungo",
+          "applicationCategory": "BusinessApplication",
+          "applicationSubCategory": "Restaurant POS & Digital QR Menu",
+          "operatingSystem": "Web, Windows, Android, iOS",
+          "inLanguage": "pt-AO",
+          "url": "https://menusjindungo.ao/",
+          "image": "https://menusjindungo.ao/qr_table_menu.png",
+          "publisher": {
+            "@id": "https://menusjindungo.ao/#organization"
+          },
+          "description": "Plataforma angolana inteligente para restauração com Menu Digital QR Code na mesa, Ecrã KDS da cozinha, Terminal do Garçom por PIN, Rastreio Take-Away e Delivery GPS, modo offline até 30 dias e Facturação Electrónica Certificada pela AGT (FE/305/AGT/2026).",
+          "featureList": [
+            "Menu Digital QR Code na Mesa sem instalação de aplicação",
+            "Ecrã KDS da Cozinha com cronómetro e alerta sonoro",
+            "Terminal do Garçom com acesso seguro por Nome e PIN",
+            "Rastreio em tempo real para Mesa, Take-Away (Senha Digital) e Delivery GPS",
+            "Facturação Electrónica Certificada pela AGT N.º FE/305/AGT/2026",
+            "Modo Offline até 30 dias com App Desktop Windows"
+          ],
+          "offers": {
+            "@type": "AggregateOffer",
+            "priceCurrency": "AOA",
+            "lowPrice": "20000",
+            "highPrice": "45000",
+            "offerCount": "4"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://menusjindungo.ao/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "O que é o Menús Jindungo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O Menús Jindungo (menusjindungo.ao) é uma plataforma angolana de software e Menu Digital Smart criada para restaurantes, esplanadas, pastelarias, churrasqueiras e cafés em Angola. Integra Menu Digital QR Code na mesa, Ecrã KDS na cozinha, Terminal do Garçom por PIN, rastreio de Take-Away e Delivery GPS e Facturação Electrónica Certificada pela AGT (FE/305/AGT/2026)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "O cliente precisa de instalar alguma aplicação para ver o Menu Digital QR?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. Basta apontar a câmara do telemóvel para o QR Code na mesa ou abrir o link do restaurante no WhatsApp ou Instagram. O menu digital abre instantaneamente no navegador."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "O Menús Jindungo funciona sem internet?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim. Com a aplicação desktop para Windows e persistência local offline de até 30 dias, o restaurante continua a registar pedidos e a emitir facturas certificadas pela AGT mesmo quando a ligação à internet falha."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "A Facturação Electrónica do Menús Jindungo está certificada pela AGT em Angola?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim. O Menús Jindungo emite Facturas-Recibo (FR), Facturas (FT), Proformas (PP) e Notas de Crédito (NC) com o certificado oficial AGT N.º FE/305/AGT/2026 e assinatura criptográfica JWS RS256."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quanto custa o Menús Jindungo em Angola?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Os planos mensais em Kwanzas começam em 20.000 Kz/mês (Plano Start com Menu QR e WhatsApp), 30.000 Kz/mês (Plano Business com Salão, KDS e Rastreio, ou Módulo POS & Facturação AGT) e 45.000 Kz/mês (Plano Corporate completo 360º com Facturação AGT e App Offline)."
+              }
+            }
+          ]
+        }
+      ]
     }
   </script>
 
@@ -67,6 +160,20 @@
 
 <body>
   <div id="root"></div>
+  <noscript>
+    <main style="font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; color: #f5f5f5; background: #0B0907;">
+      <h1>Menús Jindungo — Menu Digital QR, Cozinha KDS e Facturação AGT para Restaurantes em Angola</h1>
+      <p>O Menús Jindungo (menusjindungo.ao) é uma plataforma angolana de software inteligente criada para restaurantes, esplanadas, pastelarias, churrasqueiras, cafés e lounges em Angola.</p>
+      <ul>
+        <li>Menu Digital QR Code na mesa sem precisar de instalar aplicação</li>
+        <li>Ecrã KDS da Cozinha em tempo real com alerta sonoro e cronómetro</li>
+        <li>Terminal exclusivo do Garçom com acesso por Nome e PIN</li>
+        <li>Rastreio de pedidos em tempo real para Mesa, Take-Away e Delivery GPS</li>
+        <li>Facturação Electrónica Certificada pela AGT N.º FE/305/AGT/2026 com funcionamento offline até 30 dias</li>
+      </ul>
+      <p>Planos desde 20.000 Kz/mês em Luanda e todas as províncias de Angola. <a href="https://menusjindungo.ao/register">Criar conta de restaurante</a> | <a href="https://menusjindungo.ao/explorar">Explorar restaurantes</a> | <a href="https://menusjindungo.ao/quem-somos">Quem somos</a>.</p>
+    </main>
+  </noscript>
   <script type="module" src="/src/main.jsx"></script>
 </body>
 
